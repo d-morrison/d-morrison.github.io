@@ -68,7 +68,16 @@
     "Klock",
     "Piwowar",
     "Chieh",
-    "Santosh"
+    "Santosh",
+    "rankdir",
+    "nodesep",
+    "ranksep",
+    "fontname",
+    "fontsize",
+    "fontcolor",
+    "penwidth",
+    "knitr",
+    "kable"
   ],
   "ignorePaths": [
     "node_modules/**",
