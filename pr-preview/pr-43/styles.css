@@ -49,3 +49,26 @@ a:hover {
 .navbar[data-bs-theme="dark"] .navbar-title:hover {
   color: rgba(255, 255, 255, 1) !important;
 }
+
+/* The Off-white and Parchment palettes (offwhite.scss) tint the navbar pale,
+   so white text and icons on it are unreadable. Use the palette's ink colour
+   (contrast on the palette's navbar background: Off-white 10.8:1,
+   Parchment 9.0:1). */
+html[data-palette="offwhite"] body:not(.quarto-dark) .navbar {
+  --navbar-ink: #2b2a27;
+}
+
+html[data-palette="parchment"] body:not(.quarto-dark) .navbar {
+  --navbar-ink: #3a2f1f;
+}
+
+html[data-palette] body:not(.quarto-dark) .navbar .navbar-nav .nav-link,
+html[data-palette] body:not(.quarto-dark) .navbar .navbar-nav .nav-link .menu-text,
+html[data-palette] body:not(.quarto-dark) .navbar .navbar-brand,
+html[data-palette] body:not(.quarto-dark) .navbar .navbar-title,
+html[data-palette] body:not(.quarto-dark) .navbar .quarto-navbar-tools a,
+html[data-palette] body:not(.quarto-dark) .navbar .theme-picker .nav-link,
+html[data-palette] body:not(.quarto-dark) .navbar .aa-DetachedSearchButton,
+html[data-palette] body:not(.quarto-dark) .navbar .aa-DetachedSearchButtonIcon {
+  color: var(--navbar-ink) !important;
+}
