@@ -1,5 +1,9 @@
 ---
 title: "Teaching"
+format:
+  html:
+    mermaid:
+      theme: neutral
 ---
 
 ## Courses
@@ -59,14 +63,12 @@ The diagram shows how they relate; click a box to open that site.
 - A dotted arrow, **split off**, points from a site to a newer site that took over part of its content.
 - A thick arrow, **subfiles included**, points from a site to a site that includes its source files.
 - An orange dotted arrow, **appendices moving**, points from the *Regression Models for Epidemiology* notes to the sites taking over its prerequisite appendices.
-- A two-headed arrow, **companion**, joins the writing and computing guides.
 - A dashed box is a site in preparation, which links to its source repository.
 
 ```{mermaid}
 %%| label: fig-notes-sites
 %%| fig-cap: "How the lecture-notes sites relate."
 flowchart TB
-  subgraph notes ["Course notes"]
     mcs["Math for Computer Science<br>(mcs)"]
     mds["Math for Data Science<br>(mds)"]
     lads["Linear Algebra for Data Science<br>(lads)"]
@@ -82,13 +84,6 @@ flowchart TB
     cie["Causal Inference in Epidemiology<br>(cie)"]
     ifp["Introduction to Functional Programming<br>(ifp)"]
     dsc["Discrete Structures for Computing<br>(dsc)"]
-  end
-  subgraph guides ["Guides"]
-    psw["Principles of Scientific Writing<br>(psw)"]
-    psc["Principles of Scientific Computing<br>(psc)"]
-    pdv["Principles of Data Visualization<br>(pdv)"]
-    wai["Working with AI<br>(wai)"]
-  end
 
   mcs --> mds
   mds --> lads
@@ -119,8 +114,6 @@ flowchart TB
   rme -. appendices moving .-> pds
   rme -. appendices moving .-> sds
 
-  psw <-- companion --> psc
-
   linkStyle 22,23,24 stroke:#d95f02,color:#d95f02
 
   classDef planned stroke-dasharray: 5 5
@@ -141,11 +134,14 @@ flowchart TB
   click cie "https://morrison-lab.github.io/cie/"
   click ifp "https://morrison-lab.github.io/ifp/"
   click dsc "https://morrison-lab.github.io/dsc/"
-  click psw "https://morrison-lab.github.io/psw/"
-  click psc "https://morrison-lab.github.io/psc/"
-  click pdv "https://morrison-lab.github.io/pdv/"
-  click wai "https://morrison-lab.github.io/wai/"
 ```
+
+Four guides apply to all of the notes:
+
+- [*Principles of Scientific Writing*](https://morrison-lab.github.io/psw/) (psw)
+- [*Principles of Scientific Computing*](https://morrison-lab.github.io/psc/) (psc), the computing companion to psw
+- [*Principles of Data Visualization*](https://morrison-lab.github.io/pdv/) (pdv)
+- [*Working with AI*](https://morrison-lab.github.io/wai/) (wai)
 
 ::: {.callout-note collapse="true" title="Links between the sites"}
 
