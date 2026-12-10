@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e1416874c82d466baf35a1974673037f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6dd9052e0f1047143ea2d78c730258fd.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -74,6 +74,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<meta name="mermaid-theme" content="neutral">
 <script src="site_libs/quarto-diagram/mermaid.min.js"></script>
 <script src="site_libs/quarto-diagram/mermaid-init.js"></script>
 <link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
@@ -279,7 +280,6 @@ ul.task-list li input[type="checkbox"] {
 <li>A dotted arrow, <strong>split off</strong>, points from a site to a newer site that took over part of its content.</li>
 <li>A thick arrow, <strong>subfiles included</strong>, points from a site to a site that includes its source files.</li>
 <li>An orange dotted arrow, <strong>appendices moving</strong>, points from the <em>Regression Models for Epidemiology</em> notes to the sites taking over its prerequisite appendices.</li>
-<li>A two-headed arrow, <strong>companion</strong>, joins the writing and computing guides.</li>
 <li>A dashed box is a site in preparation, which links to its source repository.</li>
 </ul>
 <div class="cell" data-layout-align="default">
@@ -290,7 +290,6 @@ ul.task-list li input[type="checkbox"] {
 <div>
 
 <pre class="mermaid mermaid-js" data-label="fig-notes-sites">flowchart TB
-  subgraph notes ["Course notes"]
     mcs["Math for Computer Science&lt;br&gt;(mcs)"]
     mds["Math for Data Science&lt;br&gt;(mds)"]
     lads["Linear Algebra for Data Science&lt;br&gt;(lads)"]
@@ -306,13 +305,6 @@ ul.task-list li input[type="checkbox"] {
     cie["Causal Inference in Epidemiology&lt;br&gt;(cie)"]
     ifp["Introduction to Functional Programming&lt;br&gt;(ifp)"]
     dsc["Discrete Structures for Computing&lt;br&gt;(dsc)"]
-  end
-  subgraph guides ["Guides"]
-    psw["Principles of Scientific Writing&lt;br&gt;(psw)"]
-    psc["Principles of Scientific Computing&lt;br&gt;(psc)"]
-    pdv["Principles of Data Visualization&lt;br&gt;(pdv)"]
-    wai["Working with AI&lt;br&gt;(wai)"]
-  end
 
   mcs --&gt; mds
   mds --&gt; lads
@@ -343,8 +335,6 @@ ul.task-list li input[type="checkbox"] {
   rme -. appendices moving .-&gt; pds
   rme -. appendices moving .-&gt; sds
 
-  psw &lt;-- companion --&gt; psc
-
   linkStyle 22,23,24 stroke:#d95f02,color:#d95f02
 
   classDef planned stroke-dasharray: 5 5
@@ -365,10 +355,6 @@ ul.task-list li input[type="checkbox"] {
   click cie "https://morrison-lab.github.io/cie/"
   click ifp "https://morrison-lab.github.io/ifp/"
   click dsc "https://morrison-lab.github.io/dsc/"
-  click psw "https://morrison-lab.github.io/psw/"
-  click psc "https://morrison-lab.github.io/psc/"
-  click pdv "https://morrison-lab.github.io/pdv/"
-  click wai "https://morrison-lab.github.io/wai/"
 </pre>
 </div>
 </div>
@@ -379,6 +365,13 @@ Figure&nbsp;1: How the lecture-notes sites relate.
 </div>
 </div>
 </div>
+<p>Four guides apply to all of the notes:</p>
+<ul>
+<li><a href="https://morrison-lab.github.io/psw/"><em>Principles of Scientific Writing</em></a> (psw)</li>
+<li><a href="https://morrison-lab.github.io/psc/"><em>Principles of Scientific Computing</em></a> (psc), the computing companion to psw</li>
+<li><a href="https://morrison-lab.github.io/pdv/"><em>Principles of Data Visualization</em></a> (pdv)</li>
+<li><a href="https://morrison-lab.github.io/wai/"><em>Working with AI</em></a> (wai)</li>
+</ul>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
