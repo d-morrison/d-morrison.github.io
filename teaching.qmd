@@ -147,7 +147,7 @@ flowchart TB
 ::: {.callout-note collapse="true" title="Links between the sites"}
 
 Each row counts the links from one site's source to another site.
-[`data/notes-sites/count_links.py`](https://github.com/d-morrison/d-morrison.github.io/blob/main/data/notes-sites/count_links.py) wrote these counts on 2026-12-10.
+[`data/notes-sites/count_links.py`](https://github.com/d-morrison/d-morrison.github.io/blob/master/data/notes-sites/count_links.py) wrote these counts on 2026-12-10.
 
 ```{r}
 #| label: notes-site-links
