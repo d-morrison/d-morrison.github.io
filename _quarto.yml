@@ -31,7 +31,15 @@ website:
       - text: "Blog"
         href: blog.qmd
       - text: "Teaching"
-        href: teaching.qmd
+        menu:
+          - text: "Courses"
+            href: teaching.qmd
+          - text: "Lecture notes"
+            href: lecture-notes.qmd
+          - text: "Presentations"
+            href: presentations.qmd
+          - text: "Evaluations"
+            href: evals.qmd
       - text: "CV"
         href: files/CV/Morrison_CV.pdf
     right:
