@@ -72,3 +72,9 @@ html[data-palette] body:not(.quarto-dark) .navbar .aa-DetachedSearchButton,
 html[data-palette] body:not(.quarto-dark) .navbar .aa-DetachedSearchButtonIcon {
   color: var(--navbar-ink) !important;
 }
+
+html[data-palette] body:not(.quarto-dark) .navbar .aa-SubmitIcon,
+html[data-palette] body:not(.quarto-dark) .navbar .aa-SubmitIcon path {
+  color: var(--navbar-ink) !important;
+  fill: var(--navbar-ink) !important;
+}
