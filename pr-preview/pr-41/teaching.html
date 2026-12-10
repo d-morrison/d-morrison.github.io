@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-ca5965ba55fff489885b6e493e99559f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e1416874c82d466baf35a1974673037f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -278,7 +278,8 @@ ul.task-list li input[type="checkbox"] {
 <li>A solid arrow, <strong>prerequisite</strong>, points from a site to a site that assumes it.</li>
 <li>A dotted arrow, <strong>split off</strong>, points from a site to a newer site that took over part of its content.</li>
 <li>A thick arrow, <strong>subfiles included</strong>, points from a site to a site that includes its source files.</li>
-<li>A dotted arrow, <strong>appendices moving</strong>, points from the <em>Regression Models for Epidemiology</em> notes to the sites taking over its prerequisite appendices.</li>
+<li>An orange dotted arrow, <strong>appendices moving</strong>, points from the <em>Regression Models for Epidemiology</em> notes to the sites taking over its prerequisite appendices.</li>
+<li>A two-headed arrow, <strong>companion</strong>, joins the writing and computing guides.</li>
 <li>A dashed box is a site in preparation, which links to its source repository.</li>
 </ul>
 <div class="cell" data-layout-align="default">
@@ -316,7 +317,8 @@ ul.task-list li input[type="checkbox"] {
   mcs --&gt; mds
   mds --&gt; lads
   mds --&gt; pds
-  lads --&gt; pds
+  lads --&gt; vcods
+  vcods --&gt; pds
   pds --&gt; sds
   sds --&gt; lds
   sds --&gt; rme
@@ -324,7 +326,6 @@ ul.task-list li input[type="checkbox"] {
   ids --&gt; lds
   mds --&gt; cds
   cds --&gt; lds
-  vcods --&gt; lds
   lds --&gt; dds
   win --&gt; rme
   cie --&gt; rme
@@ -343,6 +344,8 @@ ul.task-list li input[type="checkbox"] {
   rme -. appendices moving .-&gt; sds
 
   psw &lt;-- companion --&gt; psc
+
+  linkStyle 22,23,24 stroke:#d95f02,color:#d95f02
 
   classDef planned stroke-dasharray: 5 5
   class vcods,cds planned
