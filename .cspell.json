@@ -68,7 +68,11 @@
     "Klock",
     "Piwowar",
     "Chieh",
-    "Santosh"
+    "Santosh",
+    "vcods",
+    "dasharray",
+    "knitr",
+    "kable"
   ],
   "ignorePaths": [
     "node_modules/**",
