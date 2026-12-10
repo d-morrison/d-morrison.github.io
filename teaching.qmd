@@ -1,10 +1,8 @@
 ---
-title: "Teaching"
+title: "Courses"
 ---
 
-## Courses
-
-### Epi 204: Quantitative Epidemiology III: Statistical Models
+## Epi 204: Quantitative Epidemiology III: Statistical Models
 
 Lecture notes and materials for Epi 204 are available on GitHub:
 
@@ -12,7 +10,7 @@ Lecture notes and materials for Epi 204 are available on GitHub:
 
 [View Teaching Evaluations](evals.qmd)
 
-#### Student Feedback Highlights
+### Student Feedback Highlights
 
 ```{r}
 #| label: epi204-comment-highlights
@@ -50,91 +48,19 @@ if (file.exists(rds_path)) {
 }
 ```
 
-## Lecture notes
-
-My lecture notes are a set of linked websites, one per subject.
-The diagram shows how they relate; click a box to open that site.
-
-- A solid arrow, **prerequisite**, points from a site to a site that assumes it.
-- A thick arrow, **subfiles included**, points from a site to a site that includes its source files.
-- A dashed box is a site in preparation, which links to its source repository.
-
-```{dot}
-//| label: fig-notes-sites
-//| fig-cap: "How the lecture-notes sites relate."
-//| column: page
-//| fig-width: 7.6
-//| fig-height: 8.2
-digraph notes {
-  graph [rankdir=TB, nodesep=0.3, ranksep=0.45, fontname="Helvetica"];
-  node [shape=box, style="rounded,filled", fillcolor="#f4f6f8", color="#5a6570",
-        fontname="Helvetica", fontsize=14, margin="0.15,0.06", target="_top",
-        tooltip="Open this site"];
-  edge [color="#5a6570", fontname="Helvetica", fontsize=11, fontcolor="#3a4550"];
-
-  mcs   [label="Math for\nComputer Science\n(mcs)", URL="https://morrison-lab.github.io/mcs/"];
-  mds   [label="Math for\nData Science\n(mds)", URL="https://morrison-lab.github.io/mds/"];
-  lads  [label="Linear Algebra\nfor Data Science\n(lads)", URL="https://morrison-lab.github.io/lads/"];
-  pds   [label="Probability for\nData Science\n(pds)", URL="https://morrison-lab.github.io/pds/"];
-  sds   [label="Statistics for\nData Science\n(sds)", URL="https://morrison-lab.github.io/sds/"];
-  ids   [label="Information Theory\nfor Data Science\n(ids)", URL="https://morrison-lab.github.io/ids/"];
-  cds   [label="Computational\nComplexity\n(cds)", URL="https://github.com/Morrison-Lab/cds", style="rounded,dashed"];
-  lds   [label="Machine\nLearning\n(lds)", URL="https://morrison-lab.github.io/lds/"];
-  dds   [label="Deep\nLearning\n(dds)", URL="https://morrison-lab.github.io/dds/"];
-  rme   [label="Regression Models\nfor Epidemiology\n(rme)", URL="https://morrison-lab.github.io/rme/"];
-  win   [label="What If?\nLecture Notes\n(win)", URL="https://morrison-lab.github.io/win/"];
-  cie   [label="Causal Inference\nin Epidemiology\n(cie)", URL="https://morrison-lab.github.io/cie/"];
-  ifp   [label="Functional\nProgramming\n(ifp)", URL="https://morrison-lab.github.io/ifp/"];
-  dsc   [label="Discrete\nStructures\n(dsc)", URL="https://morrison-lab.github.io/dsc/"];
-
-  // prerequisite
-  mcs -> mds;
-  mds -> lads;
-  mds -> pds;
-  lads -> pds;
-  pds -> sds;
-  sds -> lds;
-  sds -> rme;
-  pds -> ids;
-  ids -> lds;
-  mds -> cds;
-  cds -> lds;
-  lds -> dds;
-  win -> rme;
-  cie -> rme;
-
-  // subfiles included
-  mcs -> ifp [penwidth=2.5, label="subfiles\nincluded"];
-  mcs -> dsc [penwidth=2.5, label="subfiles\nincluded"];
-}
+```{=html}
+<script>
+// The Lecture notes and Presentations sections moved to their own pages;
+// forward old links to their anchors (issue #44).
+(function () {
+  var moved = {
+    "#lecture-notes": "lecture-notes.html",
+    "#fig-notes-sites": "lecture-notes.html#fig-notes-sites",
+    "#presentations": "presentations.html",
+    "#introduction-to-causal-inference": "presentations.html#introduction-to-causal-inference"
+  };
+  var target = moved[window.location.hash];
+  if (target) window.location.replace(target);
+})();
+</script>
 ```
-
-Four guides apply to all of the notes:
-
-- [*Principles of Scientific Writing*](https://morrison-lab.github.io/psw/) (psw)
-- [*Principles of Scientific Computing*](https://morrison-lab.github.io/psc/) (psc), the computing companion to psw
-- [*Principles of Data Visualization*](https://morrison-lab.github.io/pdv/) (pdv)
-- [*Working with AI*](https://morrison-lab.github.io/wai/) (wai)
-
-::: {.callout-note collapse="true" title="Links between the sites"}
-
-Each row counts the links from one site's source to another site.
-[`data/notes-sites/count_links.py`](https://github.com/d-morrison/d-morrison.github.io/blob/master/data/notes-sites/count_links.py) wrote these counts on 2026-12-10.
-
-```{r}
-#| label: notes-site-links
-#| echo: false
-links <- read.csv("data/notes-sites/links.csv")
-names(links) <- c("From", "To", "Links")
-knitr::kable(links)
-```
-
-:::
-
-## Presentations
-
-### Introduction to Causal Inference
-
-Douglas Ezra Morrison, Ph.D. – January 19, 2022
-
-<a href="https://health.ucdavis.edu/media-resources/ctsc/documents/pdfs/causal-inference-intro-2022.pdf">Presentation PDF</a> | <a href="https://ucdhs.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=43e9eb6f-3ed9-41ac-8ad9-ae22016572c8">Video</a> (42:18)
