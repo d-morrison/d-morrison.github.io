@@ -13,8 +13,8 @@ The diagram shows how they relate; click a box to open that site.
 //| label: fig-notes-sites
 //| fig-cap: "How the lecture-notes sites relate."
 //| column: page
-//| fig-width: 7.6
-//| fig-height: 8.2
+//| fig-width: 9.6
+//| fig-height: 9.7
 digraph notes {
   graph [rankdir=TB, nodesep=0.3, ranksep=0.45, fontname="Helvetica"];
   node [shape=box, style="rounded,filled", fillcolor="#f4f6f8", color="#5a6570",
@@ -25,6 +25,7 @@ digraph notes {
   mcs   [label="Math for\nComputer Science\n(mcs)", URL="https://morrison-lab.github.io/mcs/"];
   mds   [label="Math for\nData Science\n(mds)", URL="https://morrison-lab.github.io/mds/"];
   lads  [label="Linear Algebra\nfor Data Science\n(lads)", URL="https://morrison-lab.github.io/lads/"];
+  vcods [label="Vector Calculus and\nOptimization for\nData Science (vcods)", URL="https://morrison-lab.github.io/vcods/"];
   pds   [label="Probability for\nData Science\n(pds)", URL="https://morrison-lab.github.io/pds/"];
   sds   [label="Statistics for\nData Science\n(sds)", URL="https://morrison-lab.github.io/sds/"];
   ids   [label="Information Theory\nfor Data Science\n(ids)", URL="https://morrison-lab.github.io/ids/"];
@@ -42,6 +43,10 @@ digraph notes {
   mds -> lads;
   mds -> pds;
   lads -> pds;
+  mds -> vcods;
+  lads -> vcods;
+  vcods -> sds;
+  vcods -> lds;
   pds -> sds;
   sds -> lds;
   sds -> rme;
