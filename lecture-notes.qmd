@@ -13,7 +13,7 @@ The diagram shows how they relate; click a box to open that site.
 //| label: fig-notes-sites
 //| fig-cap: "How the lecture-notes sites relate."
 //| column: page
-//| fig-width: 9
+//| fig-width: 9.6
 //| fig-height: 9.7
 digraph notes {
   graph [rankdir=TB, nodesep=0.3, ranksep=0.45, fontname="Helvetica"];
@@ -46,6 +46,7 @@ digraph notes {
   mds -> vcods;
   lads -> vcods;
   vcods -> sds;
+  vcods -> lds;
   pds -> sds;
   sds -> lds;
   sds -> rme;
