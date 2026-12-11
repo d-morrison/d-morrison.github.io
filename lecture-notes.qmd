@@ -5,17 +5,18 @@ title: "Lecture notes"
 My lecture notes are a set of linked websites, one per subject.
 The diagram shows how they relate; click a box to open that site.
 
-- A solid arrow points from a site to a site whose pages link to it;
-  the more links, the thicker the arrow.
-  Hover over an arrow to see the count.
+- A solid arrow points from a site to a site whose pages link to it,
+  unless a path of arrows through other sites already connects the two.
+  Hover over an arrow to see the count;
+  the table below the diagram lists every link, including links back to earlier sites.
 - A dashed arrow, **subfiles included**, points from a site to a site that includes its source files.
 - A dashed box is a site in preparation, which links to its source repository.
 
 ```{dot}
 //| label: fig-notes-sites
 //| fig-cap: "How the lecture-notes sites relate."
-//| column: screen-inset
-//| fig-width: 18.5
+//| column: page
+//| fig-width: 9.6
 //| fig-height: 8.9
 digraph notes {
   graph [rankdir=TB, nodesep=0.3, ranksep=0.45, fontname="Helvetica"];
@@ -40,75 +41,22 @@ digraph notes {
   ifp   [label="Functional\nProgramming\n(ifp)", URL="https://morrison-lab.github.io/ifp/"];
   dsc   [label="Discrete\nStructures\n(dsc)", URL="https://morrison-lab.github.io/dsc/"];
 
-  // uses: from a linked site to the site whose pages link to it
-  ids -> cds [constraint=false, penwidth=1.4, tooltip="cds links to ids 8 times"];
-  mcs -> cds [penwidth=1.7, tooltip="cds links to mcs 17 times"];
-  pds -> cds [penwidth=0.6, tooltip="cds links to pds 1 times"];
-  lads -> dds [penwidth=2.5, tooltip="dds links to lads 114 times"];
-  lds -> dds [penwidth=3.4, tooltip="dds links to lds 1149 times"];
-  mcs -> dds [penwidth=2.2, tooltip="dds links to mcs 61 times"];
-  mds -> dds [penwidth=2.1, tooltip="dds links to mds 45 times"];
-  pds -> dds [penwidth=2.4, tooltip="dds links to pds 113 times"];
-  sds -> dds [penwidth=1.9, tooltip="dds links to sds 26 times"];
-  vcods -> dds [penwidth=1.8, tooltip="dds links to vcods 23 times"];
-  lads -> ids [penwidth=1.7, tooltip="ids links to lads 15 times"];
-  mcs -> ids [penwidth=2.1, tooltip="ids links to mcs 44 times"];
-  mds -> ids [penwidth=2.2, tooltip="ids links to mds 62 times"];
-  pds -> ids [penwidth=3.0, tooltip="ids links to pds 479 times"];
-  sds -> ids [constraint=false, penwidth=1.9, tooltip="ids links to sds 28 times"];
-  vcods -> ids [penwidth=0.6, tooltip="ids links to vcods 1 times"];
-  mcs -> lads [penwidth=2.6, tooltip="lads links to mcs 160 times"];
-  mds -> lads [penwidth=2.4, tooltip="lads links to mds 92 times"];
-  pds -> lads [constraint=false, penwidth=1.4, tooltip="lads links to pds 8 times"];
-  rme -> lads [constraint=false, penwidth=0.6, tooltip="lads links to rme 1 times"];
-  sds -> lads [constraint=false, penwidth=1.4, tooltip="lads links to sds 7 times"];
-  vcods -> lads [constraint=false, penwidth=1.3, tooltip="lads links to vcods 6 times"];
-  cie -> lds [penwidth=0.6, tooltip="lds links to cie 1 times"];
-  dds -> lds [constraint=false, penwidth=1.8, tooltip="lds links to dds 24 times"];
-  ids -> lds [penwidth=1.7, tooltip="lds links to ids 16 times"];
-  lads -> lds [penwidth=3.4, tooltip="lds links to lads 1217 times"];
-  mcs -> lds [penwidth=3.0, tooltip="lds links to mcs 443 times"];
-  mds -> lds [penwidth=3.4, tooltip="lds links to mds 1242 times"];
-  pds -> lds [penwidth=3.4, tooltip="lds links to pds 1440 times"];
-  rme -> lds [constraint=false, penwidth=1.6, tooltip="lds links to rme 14 times"];
-  sds -> lds [penwidth=3.6, tooltip="lds links to sds 2333 times"];
-  vcods -> lds [penwidth=3.0, tooltip="lds links to vcods 432 times"];
-  win -> lds [penwidth=0.6, tooltip="lds links to win 1 times"];
-  dsc -> mcs [constraint=false, penwidth=1.7, tooltip="mcs links to dsc 17 times"];
-  ifp -> mcs [constraint=false, penwidth=1.5, tooltip="mcs links to ifp 9 times"];
-  lads -> mcs [constraint=false, penwidth=0.6, tooltip="mcs links to lads 1 times"];
-  mds -> mcs [constraint=false, penwidth=0.6, tooltip="mcs links to mds 1 times"];
-  pds -> mcs [constraint=false, penwidth=1.3, tooltip="mcs links to pds 6 times"];
-  vcods -> mcs [constraint=false, penwidth=0.6, tooltip="mcs links to vcods 1 times"];
-  lads -> mds [constraint=false, penwidth=2.0, tooltip="mds links to lads 34 times"];
-  mcs -> mds [penwidth=2.8, tooltip="mds links to mcs 283 times"];
-  pds -> mds [constraint=false, penwidth=2.0, tooltip="mds links to pds 40 times"];
-  vcods -> mds [constraint=false, penwidth=1.6, tooltip="mds links to vcods 13 times"];
-  ids -> pds [constraint=false, penwidth=1.5, tooltip="pds links to ids 10 times"];
-  lads -> pds [penwidth=2.6, tooltip="pds links to lads 166 times"];
-  lds -> pds [constraint=false, penwidth=0.6, tooltip="pds links to lds 1 times"];
-  mcs -> pds [penwidth=2.5, tooltip="pds links to mcs 121 times"];
-  mds -> pds [penwidth=2.7, tooltip="pds links to mds 211 times"];
-  rme -> pds [constraint=false, penwidth=1.4, tooltip="pds links to rme 7 times"];
-  sds -> pds [constraint=false, penwidth=1.8, tooltip="pds links to sds 21 times"];
-  vcods -> pds [constraint=false, penwidth=0.6, tooltip="pds links to vcods 1 times"];
-  lads -> rme [penwidth=1.8, tooltip="rme links to lads 21 times"];
-  mcs -> rme [penwidth=1.3, tooltip="rme links to mcs 6 times"];
-  mds -> rme [penwidth=2.2, tooltip="rme links to mds 57 times"];
-  pds -> rme [penwidth=2.9, tooltip="rme links to pds 326 times"];
-  sds -> rme [penwidth=3.1, tooltip="rme links to sds 583 times"];
-  vcods -> rme [penwidth=1.8, tooltip="rme links to vcods 19 times"];
-  lads -> sds [penwidth=2.1, tooltip="sds links to lads 42 times"];
-  lds -> sds [constraint=false, penwidth=1.0, tooltip="sds links to lds 3 times"];
-  mcs -> sds [penwidth=1.8, tooltip="sds links to mcs 21 times"];
-  mds -> sds [penwidth=2.2, tooltip="sds links to mds 56 times"];
-  pds -> sds [penwidth=2.9, tooltip="sds links to pds 404 times"];
-  rme -> sds [constraint=false, penwidth=1.5, tooltip="sds links to rme 10 times"];
-  vcods -> sds [penwidth=1.4, tooltip="sds links to vcods 7 times"];
-  lads -> vcods [penwidth=2.7, tooltip="vcods links to lads 203 times"];
-  mcs -> vcods [penwidth=2.6, tooltip="vcods links to mcs 153 times"];
-  mds -> vcods [penwidth=2.8, tooltip="vcods links to mds 290 times"];
-  pds -> vcods [constraint=false, penwidth=1.1, tooltip="vcods links to pds 4 times"];
+  // uses, after transitive reduction (see the table for every link)
+  cie -> lds [tooltip="lds links to cie 1 times"];
+  ids -> lds [tooltip="lds links to ids 16 times"];
+  lads -> pds [tooltip="pds links to lads 166 times"];
+  lads -> vcods [tooltip="vcods links to lads 203 times"];
+  lds -> dds [tooltip="dds links to lds 1149 times"];
+  mcs -> mds [tooltip="mds links to mcs 283 times"];
+  mds -> lads [tooltip="lads links to mds 92 times"];
+  pds -> cds [tooltip="cds links to pds 1 times"];
+  pds -> ids [tooltip="ids links to pds 479 times"];
+  pds -> sds [tooltip="sds links to pds 404 times"];
+  sds -> lds [tooltip="lds links to sds 2333 times"];
+  sds -> rme [tooltip="rme links to sds 583 times"];
+  vcods -> ids [tooltip="ids links to vcods 1 times"];
+  vcods -> sds [tooltip="sds links to vcods 7 times"];
+  win -> lds [tooltip="lds links to win 1 times"];
 
   // subfiles included
   mcs -> ifp [penwidth=2.5, style=dashed, label="subfiles\nincluded"];
